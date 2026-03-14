@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Student Profile</string>
+    <string name="title_student_details">Student Details</string>
+    <string name="label_name">Name</string>
+    <string name="label_email">Email</string>
+    <string name="label_course">Course</string>
+    <string name="label_phone">Phone</string>
+    <string name="not_set">Not Set</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="update_profile">Update Profile</string>
+    <string name="hint_name">Enter Name</string>
+    <string name="hint_email">Enter Email</string>
+    <string name="hint_course">Enter Course</string>
+    <string name="hint_phone">Enter Phone Number</string>
+    <string name="profile_updated">Profile Updated Successfully</string>
+</resources>
